@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Groupe scolaire Taghilast - Unité scolaire Hadria</title>
+
+<style>
+*{box-sizing:border-box;font-family:system-ui,Segoe UI,Arial;
+ -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;}
+:root{
+ --bg:#0f172a;--panel:#111827;--card:#1f2933;
+ --green:#22c55e;--blue:#3b82f6;--warn:#f59e0b;
+ --txt:#e5e7eb;--muted:#9ca3af;
+}
+body{margin:0;background:#020617;color:var(--txt);}
+.header{
+ background:linear-gradient(135deg,#022c22,#064e3b);
+ padding:20px;text-align:center;border-bottom:2px solid #22c55e;
+}
+.header h1{margin:0;font-size:26px;letter-spacing:.5px}
+.header h2{margin:4px 0;font-size:18px;font-weight:600}
+.header p{margin:6px 0 0;color:#d1fae5;font-style:italic}
+
+.app{display:flex;min-height:100vh}
+.side{width:260px;background:var(--panel);padding:16px}
+.main{flex:1;padding:20px}
+
+/* responsive */
+@media(max-width:800px){
+ .app{flex-direction:column}
+ .side{width:100%}
+}
+
+.btn{
+ width:100%;margin:6px 0;padding:10px;border-radius:10px;
+ background:#0b1220;color:#fff;border:none;cursor:pointer;text-align:left;
+}
+.btn.active{background:linear-gradient(135deg,#22c55e,#16a34a);color:#052e16}
+
+.card{
+ background:var(--card);border-radius:16px;padding:16px;margin-top:16px
+}
+.hidden{display:none}
+.note{
+ background:#0b1220;border-left:4px solid var(--warn);
+ padding:10px;border-radius:8px;margin:8px 0
+}
+.actions{margin-top:12px}
+.pill{border:none;border-radius:999px;padding:8px 12px;cursor:pointer}
+.ex{background:#2563eb;color:#fff}
+.corr{background:#22c55e;color:#052e16}
+.q{background:#0b1220;border-radius:10px;padding:10px;margin:8px 0}
+.ans{color:#22c55e;font-weight:700}
+ul{margin-left:18px}
+</style>
+</head>
+
+<body oncontextmenu="return false">
+
+<!-- ================= HEADER ================= -->
+<div class="header">
+  <h1>Groupe scolaire Taghilast</h1>
+  <h2>Unité scolaire Hadria</h2>
+  <p>« Des résumés complets et très ciblés pour préparer et réussir son examen »</p>
+</div>
+
+<div class="app">
+<aside class="side">
+  <h3>📘 Grammaire</h3>
+  <button class="btn active" onclick="s('d1',this)">Phrase nominale / verbale</button>
+  <button class="btn" onclick="s('d2',this)">Adjectifs qualificatifs</button>
+  <button class="btn" onclick="s('d3',this)">Épithète / Attribut</button>
+  <button class="btn" onclick="s('d4',this)">Pronoms COD / COI</button>
+  <button class="btn" onclick="s('d5',this)">Phrase interrogative</button>
+  <button class="btn" onclick="s('d6',this)">La négation</button>
+  <button class="btn" onclick="s('d7',this)">La cause</button>
+</aside>
+
+<main class="main">
+
+<!-- ================== 1 ================== -->
+<section id="d1" class="card">
+<h2>La phrase nominale et la phrase verbale</h2>
+<h3>Résumé 1</h3>
+<ul>
+<li><b>Phrase verbale</b> : contient un verbe conjugué.  
+Ex. Les élèves <i>révisent</i> leurs leçons.</li>
+<li><b>Phrase nominale</b> : ne contient pas de verbe.  
+Ex. Une journée <i>magnifique</i>.</li>
+</ul>
+
+<div class="note"><b>Le sais-tu ?</b><br>
+Les phrases nominales sont souvent utilisées dans les slogans et les titres de journaux.
+</div>
+
+<div class="actions">
+<button class="pill ex" onclick="t('ex1')">📝 Exercices</button>
+<button class="pill corr" onclick="t('co1')">✅ Correction</button>
+</div>
+
+<div id="ex1" class="hidden">
+<div class="q">1) Classe : « Une grande victoire. »</div>
+<div class="q">2) Classe : « Les enfants jouent dans la cour. »</div>
+<div class="q">3) Transforme en phrase verbale : « Un match passionnant. »</div>
+</div>
+<div id="co1" class="hidden">
+<div class="q"><span class="ans">1)</span> Phrase nominale</div>
+<div class="q"><span class="ans">2)</span> Phrase verbale</div>
+<div class="q"><span class="ans">3)</span> Le match est passionnant.</div>
+</div>
+</section>
+
+<!-- ================== 2 ================== -->
+<section id="d2" class="card hidden">
+<h2>Les adjectifs qualificatifs</h2>
+<h3>Résumé 2
+</h3>
+<ul>
+<li>L’adjectif apporte une information sur le nom.</li>
+<li>Il s’accorde en <b>genre</b> et en <b>nombre</b>.</li>
+<li>Ex. un élève <i>studieux</i> / des élèves <i>studieux</i></li>
+</ul>
+
+<div class="note"><b>Le sais-tu ?</b><br>
+Certains adjectifs changent complètement : beau → belle / vieux → vieille.
+</div>
+
+<div class="actions">
+<button class="pill ex" onclick="t('ex2')">📝 Exercices</button>
+<button class="pill corr" onclick="t('co2')">✅ Correction</button>
+</div>
+
+<div id="ex2" class="hidden">
+<div class="q">1) Accorde : une maison (ancien)</div>
+<div class="q">2) Accorde : des filles (heureux)</div>
+<div class="q">3) Trouve un adjectif pour : un travail …</div>
+</div>
+<div id="co2" class="hidden">
+<div class="q"><span class="ans">1)</span> une maison ancienne</div>
+<div class="q"><span class="ans">2)</span> des filles heureuses</div>
+<div class="q"><span class="ans">3)</span> possible : un travail sérieux</div>
+</div>
+</section>
+
+<!-- ================== 3 ================== -->
+<section id="d3" class="card hidden">
+<h2>L’adjectif épithète et l’adjectif attribut</h2>
+<h3>Résumé 3</h3>
+<ul>
+<li><b>Épithète</b> : placé à côté du nom. Ex. un livre intéressant.</li>
+<li><b>Attribut</b> : placé après un verbe d’état. Ex. Le livre est intéressant.</li>
+</ul>
+
+<div class="note"><b>Le sais-tu ?</b><br>
+Les verbes d’état les plus utilisés sont : être, sembler, devenir, rester.
+</div>
+
+<div class="actions">
+<button class="pill ex" onclick="t('ex3')">📝 Exercices</button>
+<button class="pill corr" onclick="t('co3')">✅ Correction</button>
+</div>
+
+<div id="ex3" class="hidden">
+<div class="q">1) Repère : « Une classe dynamique. »</div>
+<div class="q">2) Repère : « La classe est dynamique. »</div>
+<div class="q">3) Transforme : « Un élève sérieux. » → phrase avec attribut.</div>
+</div>
+<div id="co3" class="hidden">
+<div class="q"><span class="ans">1)</span> Épithète</div>
+<div class="q"><span class="ans">2)</span> Attribut</div>
+<div class="q"><span class="ans">3)</span> L’élève est sérieux.</div>
+</div>
+</section>
+
+<!-- ================== 4 ================== -->
+<section id="d4" class="card hidden">
+<h2>Les pronoms personnels COD et COI</h2>
+<h3>Résumé 4</h3>
+<ul>
+<li><b>COD</b> : complète directement le verbe. Ex. Je lis le livre → Je <i>le</i> lis.</li>
+<li><b>COI</b> : introduit par à. Ex. Je parle à Ali → Je <i>lui</i> parle.</li>
+</ul>
+
+<div class="note"><b>Le sais-tu ?</b><br>
+Pour distinguer COD et COI, pose la question au verbe.
+</div>
+
+<div class="actions">
+<button class="pill ex" onclick="t('ex4')">📝 Exercices</button>
+<button class="pill corr" onclick="t('co4')">✅ Correction</button>
+</div>
+
+<div id="ex4" class="hidden">
+<div class="q">1) Remplace : Je regarde le film.</div>
+<div class="q">2) Remplace : Il téléphone à sa mère.</div>
+<div class="q">3) Complète : Je donne le livre à Ali → Je … donne le livre.</div>
+</div>
+<div id="co4" class="hidden">
+<div class="q"><span class="ans">1)</span> Je le regarde.</div>
+<div class="q"><span class="ans">2)</span> Il lui téléphone.</div>
+<div class="q"><span class="ans">3)</span> Je lui donne le livre.</div>
+</div>
+</section>
+
+<!-- ================== 5 ================== -->
+<section id="d5" class="card hidden">
+<h2>La phrase interrogative</h2>
+<h3>Résumé de la leçon </h3>
+<ul>
+<li>On pose une question par : intonation, est-ce que, inversion.</li>
+<li>Mots interrogatifs : qui, où, quand, pourquoi, comment…</li>
+</ul>
+
+<div class="note"><b>Le sais-tu ?</b><br>
+L’inversion est surtout utilisée dans la langue écrite.
+</div>
+
+<div class="actions">
+<button class="pill ex" onclick="t('ex5')">📝 Exercices</button>
+<button class="pill corr" onclick="t('co5')">✅ Correction</button>
+</div>
+
+<div id="ex5" class="hidden">
+<div class="q">1) Transforme : Tu viens. (intonation)</div>
+<div class="q">2) Transforme : Tu viens. (est-ce que)</div>
+<div class="q">3) Transforme : Tu viens. (inversion)</div>
+</div>
+<div id="co5" class="hidden">
+<div class="q"><span class="ans">1)</span> Tu viens ?</div>
+<div class="q"><span class="ans">2)</span> Est-ce que tu viens ?</div>
+<div class="q"><span class="ans">3)</span> Viens-tu ?</div>
+</div>
+</section>
+
+<!-- ================== 6 ================== -->
+<section id="d6" class="card hidden">
+<h2>La négation</h2>
+<h3>Résumé du cours </h3>
+<ul>
+<li>Forme simple : ne + verbe + pas.</li>
+<li>Autres formes : jamais, rien, personne, plus, aucun(e).</li>
+</ul>
+
+<div class="note"><b>Le sais-tu ?</b><br>
+Avec jamais, rien, personne → on ne met pas « pas ».
+</div>
+
+<div class="actions">
+<button class="pill ex" onclick="t('ex6')">📝 Exercices</button>
+<button class="pill corr" onclick="t('co6')">✅ Correction</button>
+</div>
+
+<div id="ex6" class="hidden">
+<div class="q">1) Négatif : Je mange.</div>
+<div class="q">2) Négatif : Il parle toujours.</div>
+<div class="q">3) Complète : Je ne vois …</div>
+</div>
+<div id="co6" class="hidden">
+<div class="q"><span class="ans">1)</span> Je ne mange pas.</div>
+<div class="q"><span class="ans">2)</span> Il ne parle jamais.</div>
+<div class="q"><span class="ans">3)</span> Je ne vois personne.</div>
+</div>
+</section>
+
+<!-- ================== 7 ================== -->
+<section id="d7" class="card hidden">
+<h2>La cause</h2>
+<h3>Résumé du cours</h3>
+<ul>
+<li>Explique pourquoi une action se produit.</li>
+<li>Outils : parce que, car, puisque, à cause de, grâce à.</li>
+</ul>
+
+<div class="note"><b>Le sais-tu ?</b><br>
+On utilise « grâce à » pour une conséquence positive.
+</div>
+
+<div class="actions">
+<button class="pill ex" onclick="t('ex7')">📝 Exercices</button>
+<button class="pill corr" onclick="t('co7')">✅ Correction</button>
+</div>
+
+<div id="ex7" class="hidden">
+<div class="q">1) Complète : Il est absent … il est malade.</div>
+<div class="q">2) Complète : Le match est annulé … la pluie.</div>
+<div class="q">3) Complète : Il a réussi … son travail.</div>
+</div>
+<div id="co7" class="hidden">
+<div class="q"><span class="ans">1)</span> parce qu’il est malade</div>
+<div class="q"><span class="ans">2)</span> à cause de la pluie</div>
+<div class="q"><span class="ans">3)</span> grâce à son travail</div>
+</div>
+</section>
+
+</main>
+</div>
+
+<script>
+(function(){
+ function g(i){return document.getElementById(i);}
+ window.s=function(i,b){
+  document.querySelectorAll('.card').forEach(x=>x.classList.add('hidden'));
+  g(i).classList.remove('hidden');
+  document.querySelectorAll('.btn').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');
+ }
+ window.t=function(i){g(i).classList.toggle('hidden');}
+
+ document.addEventListener('keydown',function(e){
+  if(e.ctrlKey&&(e.key=='u'||e.key=='s')||e.ctrlKey&&e.shiftKey&&(e.key=='I'||e.key=='i')){
+    e.preventDefault();alert("Contenu protégé");
+  }
+ });
+})();
+</script>
+
+</body>
+</html>
